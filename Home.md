@@ -1,6 +1,6 @@
-Javascript WYSIWYG editors
+# Javascript WYSIWYG editors
 
-Lightweight editors
+## Lightweight editors
 
 Froala WYSIWYG (jQuery) http://froala.com/wysiwyg-editor - https://github.com/froala/wysiwyg-editor
 
@@ -76,7 +76,7 @@ react-rte (React) https://github.com/sstur/react-rte
 
 YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/ [DEPRECATED]
 
-Heavyweight editors
+## Heavyweight editors
 
 Aloha Editor http://aloha-editor.com/
 
@@ -92,7 +92,7 @@ WebODF http://webodf.org/
 
 YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/ [DEPRECATED]
 
-Frameworks/Toolkits
+## Frameworks/Toolkits
 
 Draft.js (React) http://facebook.github.io/draft-js/
 
